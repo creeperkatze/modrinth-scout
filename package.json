@@ -36,7 +36,7 @@
         "mdast-util-to-markdown": "^2.2.3",
         "micromark-extension-gfm": "^3.0.0",
         "migrate-mongo": "^14.0.7",
-        "mongoose": "^9.12.1",
+        "mongoose": "^9.12.2",
         "parse-entities": "^4.0.2",
         "pino": "^10.4.0",
         "pino-http": "^11.0.0",
